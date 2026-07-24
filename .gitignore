@@ -1,0 +1,13 @@
+# Ambiente virtual Python
+venv/
+
+# Áudios gerados nos testes
+*.wav
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Configurações de editor
+.vscode/
+.idea/
